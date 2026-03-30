@@ -7,7 +7,8 @@ const petalCount = 90;
 const petals = [];
 const petalImg = new Image();
 // petalImg.src = 'img/petal.png';
-petalImg.src = 'img/haisai_toumei.gif';
+// petalImg.src = 'img/haisai_toumei.gif';
+petalImg.src = 'img/food032.png';
 
 const userAgent = navigator.userAgent ?? navigator.vendor ?? window.opera;
 const isIOS = /iPad|iPhone|iPod/.test(userAgent);
